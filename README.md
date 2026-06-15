@@ -48,5 +48,6 @@ This project presents an interactive Power BI dashboard built using Swiggy resta
 * Delivery Time
 
 Screenshots / Demos
-Show what the dashboard looks like. Example:
-(https://github.com/Rishi040/SWIGGY-RESTAURANTS-ANALYSIS/blob/main/Swiggy%20Restaurants%20Analysis.png)
+Show what the dashboard looks like. 
+
+Example: (https://github.com/Rishi040/SWIGGY-RESTAURANTS-ANALYSIS/blob/main/Swiggy%20Restaurants%20Analysis.png)
