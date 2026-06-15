@@ -2,11 +2,11 @@
 This project presents an interactive Power BI dashboard built using Swiggy restaurant data. The analysis focuses on restaurant distribution, customer ratings, delivery performance, pricing trends, and food preferences across different cities.
 
 ## Objectives:
-• Analyze restaurant distribution across cities.
-• Identify top-rated and most popular restaurants.
-• Study delivery time patterns and efficiency.
-• Explore the relationship between price and customer ratings.
-• Understand food type popularity and customer preferences.
+* Analyze restaurant distribution across cities.
+* Identify top-rated and most popular restaurants.
+* Study delivery time patterns and efficiency.
+* Explore the relationship between price and customer ratings.
+* Understand food type popularity and customer preferences.
 
 ## Tools & Technologies
 * 📊 Power BI Desktop – Primary business intelligence and data visualization tool used to create interactive reports and dashboards.
@@ -19,33 +19,33 @@ This project presents an interactive Power BI dashboard built using Swiggy resta
 * 📁 File Formats – .pbix for dashboard development and .png for dashboard previews and documentation.
 
 ## Key Features
-• KPI Cards for Total Restaurants, Average Ratings, Delivery Time, and Food Categories.
-• Interactive filters for City and Total Ratings.
-• Restaurant distribution analysis by city.
-• Geographic visualization of restaurant locations.
-• Price vs Rating correlation analysis.
-• Delivery time distribution analysis.
-• Dynamic and interactive dashboard design.
+* KPI Cards for Total Restaurants, Average Ratings, Delivery Time, and Food Categories.
+* Interactive filters for City and Total Ratings.
+* Restaurant distribution analysis by city.
+* Geographic visualization of restaurant locations.
+* Price vs Rating correlation analysis.
+* Delivery time distribution analysis.
+* Dynamic and interactive dashboard design.
 
 ## Key Insights
-• Identified cities with the highest restaurant concentration.
-• Analyzed customer rating trends across restaurants.
-• Evaluated delivery performance across locations.
-• Explored the impact of pricing on customer satisfaction.
-• Highlighted popular cuisines and restaurant categories.
+* Identified cities with the highest restaurant concentration.
+* Analyzed customer rating trends across restaurants.
+* Evaluated delivery performance across locations.
+* Explored the impact of pricing on customer satisfaction.
+* Highlighted popular cuisines and restaurant categories.
 
 ## Dataset
 
 ### The dataset contains restaurant information including:
 
-• Restaurant Name
-• City
-• Area
-• Food Type
-• Average Ratings
-• Total Ratings
-• Price
-• Delivery Time
+* Restaurant Name
+* City
+* Area
+* Food Type
+* Average Ratings
+* Total Ratings
+* Price
+* Delivery Time
 
 Screenshots / Demos
 Show what the dashboard looks like. Example:
